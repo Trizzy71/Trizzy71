@@ -10,8 +10,11 @@ I was already daily-driving Arch when I read Eelco Dolstra's thesis, *The purely
 ## What I'm working on
 - [building-documents](https://github.com/Trizzy71/building-documents): Homelab and things
 - [nix-config](https://github.com/Trizzy71/nix-config): Multi-host NixOS and home-manager flake
-- [cybersecurity-progress](https://github.com/Trizzy71/cybersecurity-progress): Google Cybersecurity Certificate (completed Aug 2026), CompTIA Security+ (completed Nov 2026)
-  - [sec-plus-readiness-spa](https://github.com/Trizzy71/sec-plus-readiness-spa): Study tool I made with Claude
+- [sec-plus-readiness-spa](https://github.com/Trizzy71/sec-plus-readiness-spa): Study tool I made with Claude
+ 
+## Certifications
+- [CompTIA Security+](https://www.credly.com/badges/14c96ee4-147b-40cf-8bc9-d31c7249f51a/public_url) (Nov 2026)
+- [Google Cybersecurity Professional Certificate](https://coursera.org/share/99f5741512a4a803a8cb50bd36ee8dfc) (Aug 2026)
 
 ## What I'm looking for
 Remote roles in IT, cybersecurity, or managed services. Always glad to connect with people in the field, and pointers on projects or open-source work worth contributing to are welcome!
