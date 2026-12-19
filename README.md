@@ -17,6 +17,6 @@ I was already daily-driving Arch when I read Eelco Dolstra's thesis, *The purely
 - [Google Cybersecurity Professional Certificate](https://coursera.org/share/99f5741512a4a803a8cb50bd36ee8dfc) (Aug 2026)
 
 ## What I'm looking for
-Remote roles in IT, cybersecurity, or managed services. Always glad to connect with people in the field, and pointers on projects or open-source work worth contributing to are welcome!
+IT and security roles, remote or in the Chicago area. Always glad to connect with people in the field, and pointers on projects or open-source work worth contributing to are welcome!
 
 - [My LinkedIn](https://linkedin.com/in/trizzy71)
