@@ -13,7 +13,7 @@ I was already daily-driving Arch when I read Eelco Dolstra's thesis, *The purely
 - [sec-plus-readiness-spa](https://github.com/Trizzy71/sec-plus-readiness-spa): Study tool I made with Claude
  
 ## Certifications
-- [CompTIA Security+](https://www.credly.com/badges/14c96ee4-147b-40cf-8bc9-d31c7249f51a/public_url) (Nov 2026)
+- [CompTIA Security+](https://www.credly.com/badges/14c96ee4-147b-40cf-8bc9-d31c7249f51a/public_url) (Nov 2026) - 94305352e5ab402aa091c978ac41b18c
 - [Google Cybersecurity Professional Certificate](https://coursera.org/share/99f5741512a4a803a8cb50bd36ee8dfc) (Aug 2026)
 
 ## What I'm looking for
